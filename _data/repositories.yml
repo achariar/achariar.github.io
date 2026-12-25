@@ -1,0 +1,10 @@
+github_users:
+  - achariar
+
+repo_description_lines_max: 2
+
+github_repos:
+  - achariar/linear_model
+  - achariar/var_model
+  - achariar/DSGE
+  - achariar/LaTeX_templates
